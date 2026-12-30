@@ -477,7 +477,7 @@ Plays the game for you through its own protocol, with the game off. Training, da
 <a href="https://sundial.moe/"><img src="UmamusumeX-readme-images/suite/sundial.png" alt="Sundial" width="96" height="96" /></a>
 <h3>Sundial</h3>
 <b>The Independent Training loop</b><br /><br />
-Runs the game's own Independent Training on a perpetual loop, career after career, and automates your dailies.<br /><br />
+Runs the game's own Independent Training on a loop, career after career, on up to 30 Global accounts, and does your dailies too.<br /><br />
 <a href="https://sundial.moe/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Sundial">GitHub</a>
 </td>
 </tr>
