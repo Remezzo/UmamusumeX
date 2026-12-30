@@ -44,7 +44,7 @@
 
 ## Contents
 
-[At a glance](#at-a-glance) · [Why a private server](#why-a-private-server) · [Getting started](#getting-started) · [Never stranded](#never-stranded-the-way-back-to-official) · [The game](#the-game) · [Japan](#the-japan-game) · [Languages](#languages) · [Careers](#careers) · [The control panel](#the-control-panel) · [Running careers](#running-careers-the-admin-page) · [Career tuning](#career-tuning-a-slider-for-the-rules-of-the-game) · [Gift Shop](#the-gift-shop) · [Accounts](#accounts) · [Banners and events](#banners-and-events) · [Sync](#sync-play-any-day-of-the-game) · [Mods](#mods) · [umas.gg](#umasgg) · [Settings](#settings) · [Logs](#logs-and-bug-reports) · [Saves](#your-saves) · [Playing with friends](#playing-with-friends) · [Security](#built-to-be-trusted) · [Updates and removal](#updates-and-removal) · [Troubleshooting](#troubleshooting) · [FAQ](#faq) · [All our tools](#the-icarus-suite)
+[At a glance](#at-a-glance) · [Why a private server](#why-a-private-server) · [Getting started](#getting-started) · [Never stranded](#never-stranded-the-way-back-to-official) · [The game](#the-game) · [Japan](#the-japan-game) · [Languages](#languages) · [Careers](#careers) · [The control panel](#the-control-panel) · [Running careers](#running-careers-the-admin-page) · [Career tuning](#career-tuning-a-slider-for-the-rules-of-the-game) · [Gift Shop](#the-gift-shop) · [Accounts](#accounts) · [Banners and events](#banners-and-events) · [Sync](#sync-play-any-day-of-the-game) · [Mods](#mods) · [umas.gg](#umasgg) · [Settings](#settings) · [Logs](#logs-and-bug-reports) · [Saves](#your-saves) · [Playing with friends](#playing-with-friends) · [Security](#built-to-be-trusted) · [Updates and removal](#updates-and-removal) · [Troubleshooting](#troubleshooting) · [FAQ](#faq) · [Screenshots](#screenshots) · [All our tools](#the-icarus-suite)
 
 ---
 
@@ -443,6 +443,33 @@ Closing UmamusumeX does it for you, the desktop shortcut does it, and a prompt a
 
 **How do I remove it completely?**
 Settings › About › Uninstall UmamusumeX. It also removes the certificate, which is the one thing you'd otherwise have to find in `certmgr.msc`.
+
+---
+
+## Screenshots
+
+The real control panel of UmamusumeX 2.0.13. Click a picture to see it full size, or [try the live demo on uma-x.net](https://uma-x.net/#try).
+
+<table>
+<tr>
+<td width="50%" align="center"><b>Home: both games, one Play button</b><br /><br /><a href="UmamusumeX-readme-images/screenshots/home-2.0.13.webp"><img src="UmamusumeX-readme-images/screenshots/home-2.0.13.webp" alt="Home: both games, one Play button" /></a></td>
+<td width="50%" align="center"><b>A running career, edited live</b><br /><br /><a href="UmamusumeX-readme-images/screenshots/career-2.0.13.webp"><img src="UmamusumeX-readme-images/screenshots/career-2.0.13.webp" alt="A running career, edited live" /></a></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Career tuning</b><br /><br /><a href="UmamusumeX-readme-images/screenshots/tuning-2.0.13.webp"><img src="UmamusumeX-readme-images/screenshots/tuning-2.0.13.webp" alt="Career tuning" /></a></td>
+<td width="50%" align="center"><b>Gift Shop</b><br /><br /><a href="UmamusumeX-readme-images/screenshots/gift-2.0.13.webp"><img src="UmamusumeX-readme-images/screenshots/gift-2.0.13.webp" alt="Gift Shop" /></a></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Every banner, any day</b><br /><br /><a href="UmamusumeX-readme-images/screenshots/banners-2.0.13.webp"><img src="UmamusumeX-readme-images/screenshots/banners-2.0.13.webp" alt="Every banner, any day" /></a></td>
+<td width="50%" align="center"><b>Sync: pick a day to play</b><br /><br /><a href="UmamusumeX-readme-images/screenshots/sync-2.0.13.webp"><img src="UmamusumeX-readme-images/screenshots/sync-2.0.13.webp" alt="Sync: pick a day to play" /></a></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Mods</b><br /><br /><a href="UmamusumeX-readme-images/screenshots/mods-2.0.13.webp"><img src="UmamusumeX-readme-images/screenshots/mods-2.0.13.webp" alt="Mods" /></a></td>
+<td width="50%" align="center"><b>Languages</b><br /><br /><a href="UmamusumeX-readme-images/screenshots/languages-2.0.13.webp"><img src="UmamusumeX-readme-images/screenshots/languages-2.0.13.webp" alt="Languages" /></a></td>
+</tr>
+</table>
+
+*The account, its numbers and its ids in these pictures are made up.*
 
 ---
 
