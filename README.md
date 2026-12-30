@@ -16,7 +16,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Join_the_Icarus_hub-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/vuM29KSAfX)
 
 ![Platform](https://img.shields.io/badge/platform-Windows_10_%2F_11-0078D6)
-![Version](https://img.shields.io/github/v/release/Remezzo/UmamusumeX?label=release&color=D4A017)
+![Version](https://img.shields.io/badge/release-2.0.13-D4A017)
 ![Games](https://img.shields.io/badge/games-Global_%2B_Japan-0078D6)
 ![Engine](https://img.shields.io/badge/engine-native_Rust-1f7a4d)
 ![Updates](https://img.shields.io/badge/updates-signed-1f7a4d)
