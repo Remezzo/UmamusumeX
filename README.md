@@ -39,7 +39,7 @@
 
 ## Contents
 
-[At a glance](#at-a-glance) · [Why a private server](#why-a-private-server) · [Getting started](#getting-started) · [Never stranded](#never-stranded-the-way-back-to-official) · [The game](#the-game) · [Japan](#the-japan-game) · [Languages](#languages) · [Careers](#careers) · [The control panel](#the-control-panel) · [Running careers](#running-careers-the-admin-page) · [Career tuning](#career-tuning-a-slider-for-the-rules-of-the-game) · [Gift Shop](#the-gift-shop) · [Accounts](#accounts) · [Banners and events](#banners-and-events) · [Sync](#sync-play-any-day-of-the-game) · [Mods](#mods) · [umas.gg](#umasgg) · [Settings](#settings) · [Logs](#logs-and-bug-reports) · [Saves](#your-saves) · [Playing with friends](#playing-with-friends) · [Security](#built-to-be-trusted) · [Updates and removal](#updates-and-removal) · [Troubleshooting](#troubleshooting) · [FAQ](#faq)
+[At a glance](#at-a-glance) · [Why a private server](#why-a-private-server) · [Getting started](#getting-started) · [Never stranded](#never-stranded-the-way-back-to-official) · [The game](#the-game) · [Japan](#the-japan-game) · [Languages](#languages) · [Careers](#careers) · [The control panel](#the-control-panel) · [Running careers](#running-careers-the-admin-page) · [Career tuning](#career-tuning-a-slider-for-the-rules-of-the-game) · [Gift Shop](#the-gift-shop) · [Accounts](#accounts) · [Banners and events](#banners-and-events) · [Sync](#sync-play-any-day-of-the-game) · [Mods](#mods) · [umas.gg](#umasgg) · [Settings](#settings) · [Logs](#logs-and-bug-reports) · [Saves](#your-saves) · [Playing with friends](#playing-with-friends) · [Security](#built-to-be-trusted) · [Updates and removal](#updates-and-removal) · [Troubleshooting](#troubleshooting) · [FAQ](#faq) · [All our tools](#the-icarus-suite)
 
 ---
 
@@ -453,15 +453,64 @@ UmamusumeX is free. If you paid for it, you were scammed. Get it only from [uma-
 
 ---
 
-## Part of the Icarus suite
+## The Icarus Suite
 
-UmamusumeX is one tool in a family of Umamusume utilities by **Icarus**. Join the hub for releases, help and the wider toolset:
+Six tools for Umamusume: Pretty Derby, made to go together. Pick the ones you need.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://umas.gg/"><img src="UmamusumeX-readme-images/suite/umas.png" alt="umas.gg" width="96" height="96" /></a>
+<h3>umas.gg</h3>
+<b>The community site</b><br /><br />
+Global's club rankings, trainer profiles, Team Trials, parent search and calculators, on the web.<br /><br />
+<a href="https://umas.gg/">Website</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://icarus-uma.com/"><img src="UmamusumeX-readme-images/suite/icarus.png" alt="Icarus" width="96" height="96" /></a>
+<h3>Icarus</h3>
+<b>The headless career bot</b><br /><br />
+Plays the game for you through its own protocol, with the game off. Training, dailies and your whole account, automated.<br /><br />
+<a href="https://icarus-uma.com/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Icarus">GitHub</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://sundial.moe/"><img src="UmamusumeX-readme-images/suite/sundial.png" alt="Sundial" width="96" height="96" /></a>
+<h3>Sundial</h3>
+<b>The Independent Training loop</b><br /><br />
+Runs the game's own Independent Training on a perpetual loop, career after career, and automates your dailies.<br /><br />
+<a href="https://sundial.moe/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Sundial">GitHub</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://uma-x.net/"><img src="UmamusumeX-readme-images/ux-logo-1024.png" alt="UmamusumeX" width="96" height="96" /></a>
+<h3>UmamusumeX</h3>
+<b>The private server</b><br /><br />
+Your own private server for Global and Japan, both in English. Every scenario, any banner, every rule yours to change.<br /><br />
+<a href="https://uma-x.net/">Website</a> · <a href="https://github.com/Remezzo/UmamusumeX">GitHub</a> (you are here)
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://fortunareroller.com/"><img src="UmamusumeX-readme-images/suite/fortuna.png" alt="Fortuna" width="96" height="96" /></a>
+<h3>Fortuna</h3>
+<b>The account reroller</b><br /><br />
+A fully headless account reroller for Global. Mints accounts and spends every carat on your banner, with the game closed.<br /><br />
+<a href="https://fortunareroller.com/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Fortuna">GitHub</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://overseer.moe/"><img src="UmamusumeX-readme-images/suite/overseer.png" alt="Overseer" width="96" height="96" /></a>
+<h3>Overseer</h3>
+<b>The in-game companion</b><br /><br />
+Skip what you've seen, play in your language, and weigh every turn with a live advisor. Global and JP.<br /><br />
+<a href="https://overseer.moe/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Overseer">GitHub</a>
+</td>
+</tr>
+</table>
 
 <div align="center">
 
+**One Discord for all of them: releases, help and news.**
 
-
-### [→ discord.gg/vuM29KSAfX](https://discord.gg/vuM29KSAfX)
+[![Discord](https://img.shields.io/badge/Discord-Join_the_server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/vuM29KSAfX)
 
 </div>
 
