@@ -7,25 +7,28 @@
 
 ### The whole game, on your own machine. Every rule is yours to change.
 
-**UmamusumeX is a complete private server for Umamusume: Pretty Derby on Steam (Global), with a control panel that lets you reshape almost anything the official game decides for you.** Careers in all four scenarios, a real race engine, gacha, Team Trials, Champions Meeting, Legend Races, clubs and friends. The real, unmodified game client plays against a server that lives on your PC, keeps your saves on your disk, and answers to you. One file to download, one button to play, one button to go back.
+**UmamusumeX is a complete private server for Umamusume: Pretty Derby on Steam, for both the Global and the Japan game, with a control panel that lets you reshape almost anything the official game decides for you.** Careers in every scenario, a real race engine, gacha, Team Trials, Champions Meeting, Legend Races, clubs and friends. Your own game plays against a server that lives on your PC, keeps your saves on your disk, and answers to you. One file to download, one button to play, one button to go back.
 
-[![Download](https://img.shields.io/badge/Download-UmamusumeX.exe-D4A017?style=for-the-badge)](https://github.com/Remezzo/UmamusumeX/releases/latest)
+[![Website](https://img.shields.io/badge/Website-uma--x.net-1f7a4d?style=for-the-badge)](https://uma-x.net)
 &nbsp;
-[![Discord](https://img.shields.io/badge/Discord-Join_the_Icarus_hub-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wpbd3hTBDc)
+[![Download](https://img.shields.io/badge/Download-Windows-D4A017?style=for-the-badge)](https://github.com/Remezzo/UmamusumeX/releases/latest)
+&nbsp;
+[![Discord](https://img.shields.io/badge/Discord-Join_the_Icarus_hub-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/vuM29KSAfX)
 
-![Platform](https://img.shields.io/badge/platform-Windows_%2B_Linux_(Proton)-0078D6)
-![Version](https://img.shields.io/badge/release-1.0.0-D4A017)
+![Platform](https://img.shields.io/badge/platform-Windows_10_%2F_11-0078D6)
+![Version](https://img.shields.io/github/v/release/Remezzo/UmamusumeX?label=release&color=D4A017)
+![Games](https://img.shields.io/badge/games-Global_%2B_Japan-0078D6)
 ![Engine](https://img.shields.io/badge/engine-native_Rust-1f7a4d)
-![Updates](https://img.shields.io/badge/updates-checksum_verified-1f7a4d)
+![Updates](https://img.shields.io/badge/updates-signed-1f7a4d)
 ![License](https://img.shields.io/badge/license-Proprietary-c02626)
 
-*by Remezzo and Maple* &nbsp;·&nbsp; part of Icarus
+**[uma-x.net](https://uma-x.net)** &nbsp;·&nbsp; *by Remezzo and Maple* &nbsp;·&nbsp; part of Icarus
 
 </div>
 
 ---
 
-> **Download `UmamusumeX.exe` → double-click → press Play.** It finds your game, sets itself up, starts the server, launches Steam and opens its control panel. If anything goes wrong, one button puts the game back on the official servers. You can't get stranded.
+> **Download → unzip → double-click `UmamusumeX.exe` → press Play.** It finds your game, sets itself up, starts the server, launches Steam and opens its control panel. If anything goes wrong, one button puts the game back on the official servers. You can't get stranded.
 
 **UmamusumeX is yours to control.** The official game decides what you pull, how a career rolls, when an event runs and what a race gives you. Here you decide. Everything the panel can change says what it does and when it takes effect, and anything that can break a save takes a backup first.
 
@@ -33,7 +36,7 @@
 
 ## Contents
 
-[At a glance](#at-a-glance) · [Why a private server](#why-a-private-server) · [Getting started](#getting-started) · [Never stranded](#never-stranded-the-way-back-to-official) · [The game](#the-game) · [Careers](#careers) · [The control panel](#the-control-panel) · [Running careers](#running-careers-the-admin-page) · [Career tuning](#career-tuning-a-slider-for-the-rules-of-the-game) · [Gift Shop](#the-gift-shop) · [Accounts](#accounts) · [Banners and events](#banners-and-events) · [Sync](#sync-play-any-day-of-the-game) · [Mods](#mods) · [Settings](#settings) · [Logs](#logs-and-bug-reports) · [Saves](#your-saves) · [Playing with friends](#playing-with-friends) · [Security](#built-to-be-trusted) · [Updates and removal](#updates-and-removal) · [Linux](#linux) · [Troubleshooting](#troubleshooting) · [FAQ](#faq)
+[At a glance](#at-a-glance) · [Why a private server](#why-a-private-server) · [Getting started](#getting-started) · [Never stranded](#never-stranded-the-way-back-to-official) · [The game](#the-game) · [Japan](#the-japan-game) · [Languages](#languages) · [Careers](#careers) · [The control panel](#the-control-panel) · [Running careers](#running-careers-the-admin-page) · [Career tuning](#career-tuning-a-slider-for-the-rules-of-the-game) · [Gift Shop](#the-gift-shop) · [Accounts](#accounts) · [Banners and events](#banners-and-events) · [Sync](#sync-play-any-day-of-the-game) · [Mods](#mods) · [umas.gg](#umasgg) · [Settings](#settings) · [Logs](#logs-and-bug-reports) · [Saves](#your-saves) · [Playing with friends](#playing-with-friends) · [Security](#built-to-be-trusted) · [Updates and removal](#updates-and-removal) · [Troubleshooting](#troubleshooting) · [FAQ](#faq)
 
 ---
 
@@ -42,13 +45,14 @@
 | You want to… | UmamusumeX… |
 |---|---|
 | **Start playing in minutes** | Finds the game on its own, builds a certificate on your PC, points the game at itself and launches Steam. One checklist, one administrator prompt, one Play button. |
-| **Play every scenario** | URA Finale, Unity Cup, Trackblazer and Grand Live, start to finish, with the game's own training formula, events, goals, skills, inheritance and finish screen. |
+| **Play every scenario** | All five Global scenarios (URA Finale, Unity Cup, Trackblazer, Grand Live and Grand Masters) and all fifteen on Japan, with training, events, goals, skills, inheritance and the finish screen. |
+| **Play Global and Japan** | Two games, one program. Each has its own server, accounts and saves, and Japan plays in English by default. |
 | **Change the rules** | Thirteen career sliders centred on "Normal": stat gains, failure rate, friendship speed, hint chance, energy use, spark strength, luck, rival strength and more. Pin exact numbers when you need them. |
 | **Fix or edit anything** | Edit stats, aptitudes, skills, conditions, mood, energy, fans, turn, veterans and cards on any account, while the game is running. Every edit takes a backup first. |
 | **Spoil yourself** | A Gift Shop for carats, monies, characters, support cards, tickets and refills, plus a downgrade tool for taking cards back down. |
 | **Play any day of the game** | Sync replays any past date: its events, its Scout banners, its home theme. Compare official with your server side by side. |
 | **Run events your way** | Start, end, reschedule, extend or restore any event, run your own banners and Legend Races, and give event points and Prize Coins. |
-| **Try wild game modes** | Optional mods: an Archipelago multiworld, a permadeath casino run, a Twitch chat that joins your races, a randomizer, Dream's Luck and bigger race fields. |
+| **Try wild game modes** | Optional mods: an Archipelago multiworld, a permadeath casino run, a Twitch chat that joins your races, a randomizer, Dream's Luck, and concert tools with a free camera. |
 | **Play with friends** | LAN mode lets everyone on your network join, each with their own account, clubs and follows. |
 | **Never lose your way back** | A desktop shortcut, a logon prompt and a close-the-window safety net all return the game to the official servers. |
 | **Stay safe** | Local-only by default, per-account keys, hashed passwords, a certificate valid for the game's two servers only, and backups of everything you can edit. |
@@ -67,21 +71,21 @@ UmamusumeX moves the server onto your own machine and hands you the controls:
 - **Keep it.** Your accounts, careers and rosters live in a local database. Back it up, move it, restore it.
 - **Make your own game.** Add your own Scout banners and Legend Races, randomise every career, or let a Twitch audience throw traps at you.
 
-The game client stays the real one. It isn't patched, repacked or injected. The only thing that changes is where it connects.
+On Global the game client stays the real one: it isn't patched or repacked, and only where it connects changes. The exceptions are extras you switch on yourself, such as another language or the concert tools, which add a small UmamusumeX plugin. The Japan game always uses that plugin to reach your server.
 
 ---
 
 ## Getting started
 
-> **Windows 10 or 11, and the Steam version of Umamusume: Pretty Derby, launched at least once.** That's the whole requirements list.
+> **Windows 10 or 11, and Umamusume: Pretty Derby from Steam, played once on its own past the title screen to the home screen,** so it has downloaded its game data. A spare Steam account with no link to your real game data is the safest choice.
 
-1. **Download `UmamusumeX.exe`** and put it in a folder of its own.
+1. **Download the zip** from [Releases](https://github.com/Remezzo/UmamusumeX/releases/latest) or [uma-x.net](https://uma-x.net/download/) and unzip it into a folder of its own. It is the same program in both places.
 2. **Double-click it.** A small window opens (keep it open while you play) and the control panel opens in your browser.
 3. **Press "Get started" on the Home page.** UmamusumeX finds your game, then builds a certificate on your PC. Windows asks you to confirm it: answer **Yes**. Tick the box if you'd like a *Back to official servers* shortcut on your desktop.
 4. **Press Play.** Windows asks once for administrator permission. The server starts, Steam launches the game, and an already-open game is restarted for you.
 5. **Create an account when the game asks.** It's created on your server, and nowhere else.
 
-That's it. On later days, double-click and press Play.
+That's it. On later days, double-click and press Play. The first time, Windows may say it protected your PC, because the program has no paid publisher signature yet: choose **More info → Run anyway**.
 
 **The checklist** on Home shows everything UmamusumeX needs: the game data found, the certificate trusted, the redirect on, the game's port free, the race engine ready and the data folder writable. Every red line says what's wrong in plain words and has a **Fix** button. If something else is using the port, the panel names the program.
 
@@ -97,7 +101,7 @@ A private server is only comfortable if the exit is easy. UmamusumeX has five of
 - **The desktop shortcut.** *UmamusumeX - Back to official servers* works even when UmamusumeX isn't running, with one administrator prompt.
 - **Closing UmamusumeX.** Quit asks whether to return to official servers, and Yes is the default. Closing the console window does it too, and the server can't outlive the program that started it.
 - **The logon prompt.** If your PC restarts while the redirect is on, Windows asks at sign-in whether to put the game back on the official servers. One click.
-- **Uninstall.** The About page removes the redirect, the certificate, the shortcut, the startup entry and the program itself. You choose whether your saves go too.
+- **Uninstall.** Settings › About removes the redirect, the certificate, the shortcut, the sign-in prompt and the program itself. You choose whether your saves go too.
 
 The redirect is a single marked block in the Windows hosts file. UmamusumeX backs the file up, writes it, reads it back to confirm, and only ever removes its own lines.
 
@@ -109,7 +113,7 @@ UmamusumeX re-creates the game's server endpoint by endpoint: **more than 350 of
 
 | | |
 |---|---|
-| **Careers** | All four scenarios (URA Finale, Unity Cup, Trackblazer, Grand Live) with the game's own training formula, support-card bonding, events, goals, inheritance, skills and the finish screen. |
+| **Careers** | All five Global scenarios and all fifteen Japan ones, with support-card bonding, events, goals, inheritance, skills and the finish screen. |
 | **Races** | A compiled race engine simulates every race: positions, pace, stamina, skills and overtakes. The client replays it as it would a real race, and the same seed gives the same race. |
 | **Gacha** | Banners, rates, guarantees, tickets, sparks and duplicates from the game's own data, plus banners you add or hide. |
 | **Team Trials** | Opponents drawn from a pool of characters (never the same character twice on one team), classes, promotions and rewards, with a setting for how often a win drops a gift box. |
@@ -120,7 +124,26 @@ UmamusumeX re-creates the game's server endpoint by endpoint: **more than 350 of
 | **Media** | The jukebox, live theatre, concerts, galleries and the note archive. |
 | **Every race unlocked** | Every race's trophy is reported from the start, so no race is locked to "view only" and View Results is open from day one. |
 
-Existing saves always load. Every account is stored in a local database with automatic backups.
+Existing saves carry over to new versions. Every account is stored in a local database with automatic backups.
+
+---
+
+## The Japan game
+
+The Japan game is a separate game on Steam, and it gets a server of its own.
+
+- **Set up once.** Close Steam, pick **Japan** on Home and press **Set up Japan**. After that it's one button: **Play Japan**.
+- **In English by default.** Menus, careers, skills, race commentary and a growing part of the stories. You can turn the translation off.
+- **Its own world.** Accounts, saves, logs, mod settings and custom banners are kept apart from Global's.
+- **A small plugin.** It goes in when the game starts and comes out when the game closes. *Remove Japan setup* puts Steam's launch option back as it was.
+
+The Japan game is only offered in the Japanese Steam store. The [setup guide](https://uma-x.net/setup/#japan) explains how to get it.
+
+---
+
+## Languages
+
+English is built in. Language packs for **French, German, Italian and Brazilian Portuguese** can be downloaded inside the panel, under Admin › Running careers › **Languages**. You can choose the language of the panel and of each game. The packs are still growing, so some texts stay in English for now.
 
 ---
 
@@ -140,16 +163,17 @@ Every scenario plays the way the game plays it: its own goals, its own training 
 
 ## The control panel
 
-Double-click UmamusumeX and the whole thing opens in your browser. No command line, ever. It has seven pages, a status rail and a quick-search box.
+Double-click UmamusumeX and the whole thing opens in your browser. No command line, ever. It has a page for each job, a status rail and a quick-search box.
 
 | Page | What it's for |
 |---|---|
-| **Home** | The first-run checklist, Play, game and server status, live activity, and every account on the server. |
+| **Home** | The first-run checklist, Play for Global and Japan, game and server status, and the Accounts tab with every account on the server. |
 | **Admin** | Running careers (stats, aptitudes, skills, conditions, turn, rules and cheats) and the Gift Shop. |
 | **Mods** | Optional game modes, each with its own page. |
 | **Banners and events** | What Scout shows, when events run, and your own banners and Legend Races. |
 | **Sync** | Play any past day, compare official with your server, see what's coming. |
-| **Settings** | Accounts and security, the launcher, backups, diagnostics and every server setting. |
+| **umas.gg** | The community site for official Global, right inside the panel. |
+| **Settings** | Accounts and security, the launcher, backups, diagnostics and About. |
 | **Logs** | A live, redacted record of what the game asked for and how the server answered. |
 
 **The status rail** on the right shows the server's state, the players connected, a plain-language line about what's going on right now ("Haru Urara is on turn 22", not an endpoint name), and a **Needs attention** list. When a change needs the game to go back to its title screen or restart, Needs attention says so and clears itself once it has happened.
@@ -186,6 +210,7 @@ Admin edits careers while the game is running. Every edit takes a backup first, 
 | **Fix the career screen** | Rebuilds this turn's goals, races and training buttons if they look wrong. Stats and progress stay. |
 | **Unlock this turn's buttons** | Turns on every greyed-out button on the training screen until the next turn. |
 | **Clear stuck events** | If the game freezes or loads forever on an event, throws away waiting events and half-finished races. Shows how many are stuck right now. |
+| **Rescue a stuck career** | Gets a career that is stuck in a scene back to the training screen. |
 | **Replay story events** | Marks events from a turn onwards as unseen so they play again. |
 | **Max out this career** | Maxes stats and skill points and teaches every skill. Finish the career in the game to keep the trainee. |
 | **Put the career aside** | Saves the running career under a name and clears it, so you can start another. Resume it later. |
@@ -193,7 +218,7 @@ Admin edits careers while the game is running. Every edit takes a backup first, 
 
 **How changes apply** lists, at a glance, which edits show from the next turn and which need the title screen.
 
-**Rules and cheats** open the settings that govern careers: tuning, stamina, idle training and the roster. A **TESTING ON** badge shows whenever a cheat is active.
+**Rules and cheats** open the settings that govern careers: tuning, stamina, idle training and the roster. A **Cheats on** badge shows whenever a cheat is active.
 
 ---
 
@@ -227,7 +252,7 @@ Every setting in the panel states when it takes effect: right away, next turn, n
 
 ## The Gift Shop
 
-Gifts always go to the account in the game right now.
+Find it under Admin, second tab. Gifts go to the account in the game right now, or to the one you pressed **Send gifts** on; the top of the page names it.
 
 - **Quick gifts.** Carats, monies, a TP and RP refill, or every character and card at once.
 - **Cards and roster.** Max your support cards, trainee cards and veterans, reset today's dailies, or add a friend to lend.
@@ -240,11 +265,11 @@ Gifts arrive in the game's present box. Open it and tap **Collect All**. Whole-c
 
 ## Accounts
 
-Every account on your server shows up on Home with its own page. The panel can:
+Every account on your server shows up on Home, in the Accounts tab, with its own page. The panel can:
 
 - Show and change currencies, items, cards and the present box.
 - Give items and carats, and send mail.
-- Edit **veterans** one at a time: stats, aptitudes, fans, max one out, and export or import a veteran as a file you can hand to a friend.
+- Edit **veterans** one at a time: stats, aptitudes, skills, sparks, lineage and fans, max one out, and export or import a veteran as a file you can hand to a friend.
 - Edit a **veteran roster** of up to hundreds of trainees, with a size limit you set.
 - Reset an account's Data Link password.
 - Delete an account, behind a typed confirmation.
@@ -287,7 +312,7 @@ New events arrive with official game updates: the server tells the game when new
 
 ## Mods
 
-Mods are optional, off until you switch them on, and each one says when it takes effect. They're all built into the server; the game client stays untouched except where noted.
+Mods are optional, off until you switch them on, and each one says when it takes effect.
 
 | Mod | What it does |
 |---|---|
@@ -296,21 +321,27 @@ Mods are optional, off until you switch them on, and each one says when it takes
 | **Derby Casino** | A permadeath run: a trainee whose career ends early is gone for good. Careers pay Monies, a debt grows until it falls due, and new trainees only come out of a slot machine. Every price and rate is a setting. |
 | **Randomizer** | Every new career rerolls the trainee's aptitudes, starting stats and skill hints, and the deck if you like. A seed replays the same roll. |
 | **Twitch Derby** | Your stream's chat joins your races: `!join` names your rivals, channel points send traps and boons to your next career, and predictions open on your big races. If Twitch is down, the game plays on. |
-| **Big fields** *(experimental)* | A client-side plugin for race fields of more than 18 runners. It's the one mod that touches the game client, it needs a plugin loader, and modifying the client is against the official game's terms. Use it on the private server only. |
+| **Live Theater** | One uma in several concert slots, or in all of them. Your own line-ups come back when you turn it off. |
+| **Concert tools** | Pause, seek and loop concerts, choose who sings each part, play portrait concerts in landscape, and fly a free camera through concerts and races. |
 
-Archipelago and Derby Casino can't run together. Turning on Archipelago sets Derby Casino and Dream's Luck aside, and turning it off brings them back.
+While Archipelago is on, the other mods are switched off and locked. Archipelago and Derby Casino are for Global only for now; on Japan, the mods keep their own settings.
+
+---
+
+## umas.gg
+
+The umas.gg page shows the community site for official Global without leaving the panel: club rankings, trainer profiles, Team Trials, parent search and calculators. Everything on it is umas.gg's own. No account data is sent to it.
 
 ---
 
 ## Settings
 
-The Settings page holds everything that isn't a game rule:
+The Settings page holds how the server runs. The rules of the game are tiles on Admin › Running careers, and each one has a reset to its defaults.
 
 - **Accounts and security.** Account protection, sign-in checks, and whether accounts from the official game are accepted.
 - **Launcher.** LAN mode, whether the panel opens when the game connects, notifications, and whether other programs' traffic is passed to the official servers.
 - **Backups.** Export every save as one file, import it back with validation, and restore any automatic backup.
 - **Diagnostics.** Log level, session recording for bug reports, and the checks.
-- **Server settings.** Careers (scenarios offered, TP cost, recovery and refills), Racing (Team Trials RP and gifts), Testing (forced SSR rate, a held-open Legend Race, field size, the server's clock) and one section per mod. Every setting has a plain description and a **Reset to defaults** button.
 
 Settings save as you press Save, and a badge tells you when any testing setting is on.
 
@@ -326,7 +357,7 @@ The Logs page is a live record of what the game asked for and how the server ans
 
 Your accounts, careers, rosters, settings and logs live in a single data folder under your user profile, so replacing the exe with a newer one keeps everything.
 
-- **Automatic backups** before every admin edit.
+- **Automatic backups** when the server starts and before every admin edit.
 - **Export and import** of everything as one file.
 - **Restore** from any backup in Settings.
 - **Separate saves** for Archipelago seeds and Derby Casino runs, so the normal save is never touched.
@@ -336,7 +367,7 @@ Your accounts, careers, rosters, settings and logs live in a single data folder 
 
 ## Playing with friends
 
-Turn on **LAN mode** in Settings › Launcher and devices on your network reach the game server, each with their own account. Friends can join clubs, follow each other and race each other's trainees. The control panel itself is reachable from your PC only, always. Use LAN mode on a network you trust.
+Turn on **LAN mode** in Settings › Launcher and devices on your network can reach the game server, each with their own account. UmamusumeX sets up your PC only: every other device has to be set up by hand, by sending the game's address to your PC and trusting your server's certificate. Friends can join clubs, follow each other and race each other's trainees. The control panel stays reachable from your PC only. Use LAN mode on a network you trust.
 
 ---
 
@@ -344,26 +375,22 @@ Turn on **LAN mode** in Settings › Launcher and devices on your network reach 
 
 - **Native-compiled.** The program and its race engine are one Rust binary. The server's data queries and request names are not stored as readable text inside it.
 - **Local by default.** The game server answers only your PC unless you switch on LAN mode. The panel answers only your PC, needs a per-session token, and refuses other websites and other hosts.
-- **Accounts that can't be taken over.** Every request must carry its account's own key, or come from the device the account belongs to. A trainer ID alone gets nobody in, and Data Link passwords can't be brute-forced.
+- **Accounts that can't be taken over.** Every request must carry its account's own key, or come from the device the account belongs to. A trainer ID alone gets nobody in, and wrong Data Link passwords are slowed down, so guessing one isn't practical.
 - **No exploits.** The server is authoritative: prices, counts, ownership, race entries, skill purchases and rewards are checked on every request, and a request resent after a lost response is answered once, never applied twice.
-- **Your data stays yours.** Nothing is sent anywhere. Passwords are stored hashed and never logged.
+- **Your data stays yours.** No account data is sent anywhere. The program goes online to check for updates and language packs, to load the umas.gg page, and to ask umas.gg for Global's current game version. Passwords are stored hashed and never logged.
 - **A careful certificate.** It's generated on your PC, valid for the game's two servers only, and its signing key is never stored.
 - **Careful with your system.** The hosts file is backed up and verified; only UmamusumeX's own processes are ever stopped.
-- **Tested end to end.** Thousands of real game requests are replayed against every build and must match byte for byte, alongside attack tests for every exploit that has ever been fixed.
+- **Tested end to end.** Thousands of automated tests, plus recorded real game sessions replayed against the server to catch anything that changes by accident.
 
 ---
 
 ## Updates and removal
 
-**Updating.** The panel tells you when a new version is out. Press **Update now** and UmamusumeX downloads it, verifies its checksum, stops the server, swaps itself in and restarts, without turning the redirect off. Nothing installs until you press the button.
+**Updating.** The panel tells you when a new version is out, whether you downloaded it here or from [uma-x.net](https://uma-x.net). Press **Update now** and UmamusumeX downloads it, checks its signature and checksum, swaps itself in and restarts. Nothing installs until you press the button, your saves stay where they are, and **Roll back** returns to the previous version.
 
-**Removing.** The About page has an Uninstall button. It returns the game to the official servers, removes the certificate, the desktop shortcut and the startup entry, and deletes the program. You choose whether to keep your saves.
+**Still on 1.0?** Download the new version once by hand and replace the old program with it. On first start it copies your saves over if it finds them; your originals are never moved or deleted.
 
----
-
-## Linux
-
-The game runs on Linux through Steam's Proton, and so does UmamusumeX. Setup scripts handle the certificate and the redirect for you. Run the setup once, start the server, and launch the game from Steam as usual.
+**Removing.** Settings › About has an Uninstall button. It returns the game to the official servers, puts the Japan game's launch option back, removes the certificate, the desktop shortcut and the sign-in prompt, and deletes the program. You choose whether to keep your saves.
 
 ---
 
@@ -372,9 +399,11 @@ The game runs on Linux through Steam's Proton, and so does UmamusumeX. Setup scr
 | Symptom | What to do |
 |---|---|
 | **The game can't connect** | Open the panel's checklist. A red line says what's wrong and its Fix button repairs it. The usual causes are an untrusted certificate (answer Yes in Windows' dialog) and the redirect being off. |
-| **"Refusing unknown viewer" in the log** | The game still holds an account from the official servers. Log out in the game or clear its data so it makes a new account here, or allow such accounts in Settings. |
+| **"Refusing unknown viewer" in the log** | The game still holds an account from the official servers. To play it here, allow such accounts in Settings › Accounts & security. |
 | **A career screen looks wrong** | Admin › Maintenance › **Fix the career screen**, then go back to the title screen and press Continue. |
-| **The game freezes on an event or "Now Loading"** | Maintenance › **Clear stuck events**, then restart the game. |
+| **The game freezes on an event** | Admin › Maintenance › **Clear stuck events**, then restart the game. |
+| **The game is stuck on "Now Loading"** | Its data is missing or older than the game. Close UmamusumeX, start the game from Steam on its own, play to the home screen so it finishes downloading, then try again. |
+| **The Japan server won't start** | Its tile on Home says why. |
 | **An event or banner isn't showing** | Restart the game. If it still isn't there, play once on the official servers so the game updates its files. |
 | **A setting doesn't seem to apply** | Each setting says when it takes effect. Most career settings apply from the next turn. |
 | **Windows warns about an unknown publisher** | Normal for a new program without a paid signature. Choose **More info → Run anyway**. |
@@ -384,16 +413,19 @@ The game runs on Linux through Steam's Proton, and so does UmamusumeX. Setup scr
 ## FAQ
 
 **Does this touch my real account?**
-No. While the redirect is on, the game talks only to your PC, and the accounts you play on it exist only on your server. For extra safety, use a Steam account with no Data Link to your real game data.
+Not on the official servers: while the redirect is on, the game talks only to your PC. If the game makes a new account here, it then signs in with that one. UmamusumeX keeps a copy of the game's own sign-in before Play, and *Return to official servers* offers to put it back. For extra safety, use a Steam account with no Data Link to your real game data.
 
 **Do I need to patch or mod the game?**
-No. The client is the real one, untouched. Only the optional Big fields mod touches it.
+No. Global works with the client as it is; only optional extras such as other languages and the concert tools add a plugin. For Japan, UmamusumeX puts its plugin in and takes it out for you.
 
 **Where are my saves, and how do I back them up?**
 In UmamusumeX's data folder under your user profile. The Settings page exports everything as one file and restores any automatic backup.
 
 **Can I use it offline?**
-Yes. Once the game is installed, nothing needs the internet, apart from the update check and the optional Twitch mod.
+The server runs on your own PC and doesn't need the internet. The games still download their own updates and data, and updates, language packs, umas.gg and the Twitch mod need a connection.
+
+**Is there a Linux version?**
+Not for this version. UmamusumeX 2 is Windows only for now.
 
 **What if the game updates?**
 The server tells the game when newer data exists, and the game fetches it. New events show up once you restart.
@@ -402,17 +434,19 @@ The server tells the game when newer data exists, and the game fetches it. New e
 Closing UmamusumeX does it for you, the desktop shortcut does it, and a prompt at Windows sign-in offers it. You'd have to try quite hard to stay stranded.
 
 **How do I remove it completely?**
-About › Uninstall. It also removes the certificate, which is the one thing you'd otherwise have to find in `certmgr.msc`.
+Settings › About › Uninstall UmamusumeX. It also removes the certificate, which is the one thing you'd otherwise have to find in `certmgr.msc`.
 
 ---
 
 ## Disclaimer and licence
 
-UmamusumeX is an independent, unofficial project. It is **not affiliated with, endorsed by or sponsored by Cygames, Inc.** "Umamusume: Pretty Derby" and all related names and marks belong to their owners. No game assets are distributed: the server reads the game's data from your own installed copy.
+UmamusumeX is an independent, unofficial project. It is **not affiliated with, endorsed by or sponsored by Cygames, Inc.** "Umamusume: Pretty Derby" and all related names and marks belong to their owners. The game itself is not distributed: the server reads the game's data from your own installed copy.
 
 UmamusumeX is **proprietary software**; see [LICENSE](LICENSE). You may download and run the official build for personal use. You may not copy, modify, redistribute or reuse it or its code. All rights reserved © 2026 Remezzo / Icarus.
 
-Bundled third-party libraries keep their own licences; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Bundled third-party libraries keep their own licences. Their notices are packed inside the program: `UmamusumeX.exe notices` prints them.
+
+UmamusumeX is free. If you paid for it, you were scammed. Get it only from [uma-x.net](https://uma-x.net), this page or our Discord.
 
 ---
 
@@ -424,7 +458,7 @@ UmamusumeX is one tool in a family of Umamusume utilities by **Icarus**. Join th
 
 
 
-### [→ discord.gg/wpbd3hTBDc](https://discord.gg/wpbd3hTBDc)
+### [→ discord.gg/vuM29KSAfX](https://discord.gg/vuM29KSAfX)
 
 </div>
 
