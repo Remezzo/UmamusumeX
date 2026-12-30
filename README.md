@@ -442,7 +442,7 @@ Settings › About › Uninstall UmamusumeX. It also removes the certificate, wh
 
 UmamusumeX is an independent, unofficial project. It is **not affiliated with, endorsed by or sponsored by Cygames, Inc.** "Umamusume: Pretty Derby" and all related names and marks belong to their owners. The game itself is not distributed: the server reads the game's data from your own installed copy.
 
-UmamusumeX is **proprietary software**; see [LICENSE](LICENSE). You may download and run the official build for personal use. You may not copy, modify, redistribute or reuse it or its code. All rights reserved © 2026 Remezzo / Icarus.
+UmamusumeX is **proprietary software**; see [LICENSE](LICENSE). You may download and run the official build for personal use. You may not copy, modify, redistribute or reuse it or its code. All rights reserved © 2026 Remezzo.
 
 Bundled third-party libraries keep their own licences. Their notices are packed inside the program: `UmamusumeX.exe notices` prints them.
 
