@@ -26,6 +26,9 @@
 
 </div>
 
+> [!TIP]
+> **Playing on official Global too? Visit umas.gg, our community site!** See club rankings, trainer profiles and Team Trials, find parents and use the calculators. It is also built into UmamusumeX, on its own page in the panel. [Go to umas.gg](https://umas.gg/)
+
 ---
 
 > **Download → unzip → double-click `UmamusumeX.exe` → press Play.** It finds your game, sets itself up, starts the server, launches Steam and opens its control panel. If anything goes wrong, one button puts the game back on the official servers. You can't get stranded.
